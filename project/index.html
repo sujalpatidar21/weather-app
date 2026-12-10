@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top"><span aria-hidden="true">⛅</span> Weather</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#today">Today</a>
+      <a href="#week">7 days</a>
+    </nav>
+  </header>
+
+  <main class="app" id="top">
+    <section class="intro">
+      <div class="intro-text">
+        <h1 class="intro-title">Plan your day around the sky</h1>
+        <p>Check current conditions, the next few hours and the week ahead for a city.</p>
+      </div>
+    <form class="search-form" role="search">
+      <label class="search-label" for="city-input">City</label>
+      <div class="search-row">
+        <input class="search-input" id="city-input" name="city" type="text" placeholder="Search for a city" required>
+        <button class="search-button" type="submit">Search</button>
+      </div>
+    </form>
+    </section>
+
+    <div class="dashboard" id="today">
+      <div class="dashboard-main">
+
+    <section class="current-card" aria-labelledby="current-city">
+      <div class="current-main">
+        <h2 class="current-city" id="current-city">Vadodara</h2>
+        <p class="current-date">Thursday, 2:00 pm</p>
+        <p class="current-temp">32°C</p>
+        <p class="current-condition">Sunny</p>
+        <p class="current-range">High 32°, low 17°. Feels like 31°.</p>
+      </div>
+      <span class="current-icon" role="img" aria-label="Sunny">☀️</span>
+      <dl class="current-details">
+        <div class="detail">
+          <dt>Wind</dt>
+          <dd class="current-wind">10 km/h NE</dd>
+        </div>
+        <div class="detail">
+          <dt>Humidity</dt>
+          <dd class="current-humidity">17%</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="panel" aria-labelledby="hourly-title">
+      <h2 class="section-title" id="hourly-title">Next few hours</h2>
+      <ul class="hourly-row" tabindex="0">
+        <li class="hour">
+          <span>Now</span>
+          <span class="hour-icon" role="img" aria-label="Sunny">☀️</span>
+          <strong>32°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+        <li class="hour">
+          <span>3 pm</span>
+          <span class="hour-icon" role="img" aria-label="Sunny">☀️</span>
+          <strong>32°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+        <li class="hour">
+          <span>4 pm</span>
+          <span class="hour-icon" role="img" aria-label="Sunny">☀️</span>
+          <strong>31°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+        <li class="hour">
+          <span>5 pm</span>
+          <span class="hour-icon" role="img" aria-label="Sunny">☀️</span>
+          <strong>30°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+        <li class="hour">
+          <span>6 pm</span>
+          <span class="hour-icon" role="img" aria-label="Clear night">🌙</span>
+          <strong>27°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+        <li class="hour">
+          <span>7 pm</span>
+          <span class="hour-icon" role="img" aria-label="Clear night">🌙</span>
+          <strong>25°</strong>
+          <span class="hour-rain">💧 0%</span>
+        </li>
+      </ul>
+    </section>
+
+      </div>
+
+    <section class="stats" aria-label="Today's details">
+      <article class="stat-card">
+        <h3><span aria-hidden="true">☀️</span> UV index</h3>
+        <p class="stat-value">5</p>
+        <p class="stat-note">Moderate</p>
+        <p class="stat-tip">Wear sunscreen if you’re outside in the afternoon.</p>
+      </article>
+      <article class="stat-card">
+        <h3><span aria-hidden="true">🌅</span> Sunrise</h3>
+        <p class="stat-value">7:03 am</p>
+        <p class="stat-note">Sunset 5:52 pm</p>
+        <p class="stat-tip">Nearly 11 hours of daylight today.</p>
+      </article>
+      <article class="stat-card">
+        <h3><span aria-hidden="true">🧭</span> Pressure</h3>
+        <p class="stat-value">1013 hPa</p>
+        <p class="stat-note">Normal</p>
+        <p class="stat-tip">Dry, settled weather is expected.</p>
+      </article>
+      <article class="stat-card">
+        <h3><span aria-hidden="true">👁️</span> Visibility</h3>
+        <p class="stat-value">6 km</p>
+        <p class="stat-note">Light haze</p>
+        <p class="stat-tip">Distant views may look slightly hazy.</p>
+      </article>
+    </section>
+
+    </div>
+
+    <section id="week" aria-labelledby="forecast-title">
+      <h2 class="section-title" id="forecast-title">7-day forecast</h2>
+      <ul class="forecast-row" tabindex="0">
+        <li class="forecast-card">
+          <span class="forecast-day">Thu</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">32°</span>
+          <span class="forecast-min">17°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="21" width="79" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Fri</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">31°</span>
+          <span class="forecast-min">18°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="26" width="68" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Sat</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">30°</span>
+          <span class="forecast-min">17°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="21" width="68" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Sun</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">29°</span>
+          <span class="forecast-min">15°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="11" width="74" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Mon</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">29°</span>
+          <span class="forecast-min">14°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="5" width="79" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Tue</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">30°</span>
+          <span class="forecast-min">13°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="0" width="89" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+        <li class="forecast-card">
+          <span class="forecast-day">Wed</span>
+          <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+          <span class="forecast-max">29°</span>
+          <span class="forecast-min">13°</span>
+          <svg class="range-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="range-track" width="100" height="8" rx="4"/>
+            <rect class="range-fill" x="0" width="84" height="8" rx="4"/>
+          </svg>
+          <span class="forecast-rain">💧 0%</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

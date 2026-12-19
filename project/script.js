@@ -1,6 +1,3 @@
-// ---------- 1. Fallback data ----------
-// Shown only until live data loads (or if loading fails).
-// Live data is converted into this same shape. Temperatures are always in °C.
 const sampleWeather = {
   city: "Vadodara",
   current: {
